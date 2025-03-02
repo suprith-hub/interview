@@ -55,6 +55,6 @@ Structure:</strong> Header.Payload.Signature
   ```
 
   Example signature:  
-  SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
+  SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5cd
 
 </details>
